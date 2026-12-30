@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://digitalnaamjap.github.io/naamjap/sitemap.xml
